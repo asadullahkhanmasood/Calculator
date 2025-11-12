@@ -103,7 +103,7 @@ calculator/
 
 ## 🔗 Live Demo
 
-[View Live Calculator](https://yourusername.github.io/calculator/)
+[View Live Calculator](https://asadullahkhancalculator.vercel.app/)
 
 ---
 
